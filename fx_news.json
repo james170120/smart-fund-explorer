@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:00:25.448Z",
+ "updated": "2026-12-05T07:00:25.482Z",
  "items": [
   {
    "cur": "USD",
@@ -87,13 +87,6 @@
   },
   {
    "cur": "JPY",
-   "title": "日圓匯率在161日圓前半小幅波動，靜待美國就業報告；東京市場因股市重挫一度貶至160日圓後半",
-   "source": "BigGo 財經",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zdUoxVDNWNUJLQS15OXBGdFkxSFNuSzgzWnNLNHQyaEdRX0RuQ0FCOG5nRUhQanlCekZxUm96REV4d3NiLThrYkM1ZzZybjFrWXVfZ3hWMV9vSENqMUhQZS15WmJqQmJRTzl2aU9WdDdUWDNfemo1LW9R?oc=5",
-   "pubDate": "2026-12-04T11:25:00.000Z"
-  },
-  {
-   "cur": "JPY",
    "title": "日圓走勢怎麼看？利差、干預與換匯成本的完整框架",
    "source": "Mitrade",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUxHVU1lN1pkRDhPTkh1c3ZOUGUwMFJWdG0yWExiMVhKLVRYaGRkUjJQRHF3TlE5eGt1a0ZHRUZZY0xkLWVXNlRHV3U3SXhxMlRiVXB1OGdoRWRuYUxtci1MQzFRc3lmMnZzT0NwU0w3cG1GNkJjUHMzY2ZyVDFtMVBwb1NjZ3E0d0pQanoxaWVQWHc?oc=5",
@@ -101,17 +94,24 @@
   },
   {
    "cur": "JPY",
+   "title": "日圓匯率在161日圓前半小幅波動，靜待美國就業報告；東京市場因股市重挫一度貶至160日圓後半",
+   "source": "BigGo 財經",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zdUoxVDNWNUJLQS15OXBGdFkxSFNuSzgzWnNLNHQyaEdRX0RuQ0FCOG5nRUhQanlCekZxUm96REV4d3NiLThrYkM1ZzZybjFrWXVfZ3hWMV9vSENqMUhQZS15WmJqQmJRTzl2aU9WdDdUWDNfemo1LW9R?oc=5",
+   "pubDate": "2026-12-04T11:25:00.000Z"
+  },
+  {
+   "cur": "JPY",
+   "title": "日圓貶破161 日美財長傳今晚會談、可能討論匯率- 新聞",
+   "source": "MoneyDJ",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2E2dURWZ0xiaFJFWXZhbE1GVTVFUUZNV2h1ZjZXR0RPS0haM1VZaUlzcnpzeFc5My1qajJpVlgwSzVUeTBXS3YyY1VLVnZfSXI4Zlc2elFGdno0SXBSTFVDQjFkMk1LUU9QaEIweTNFUWdiU1lyY2U0anpCN1FvQzhyUDNxS0gzaVBLRWk5R1cxdw?oc=5",
+   "pubDate": "2026-12-02T22:13:00.000Z"
+  },
+  {
+   "cur": "JPY",
    "title": "韓元兌日圓匯率貶破100日圓兌820韓元，「名牌去日本買」擴散，韓國百貨業績拉警報",
    "source": "BigGo 財經",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02R0NtckhSQ3BzTTAwX3owaWg5bzNSell1UFRlZ0hkQmhjVmtOcldTWHNpcXpKbkY4eFVlcWZoNWdvVjRSdDh4MmtPVnpjZVU2QTEwTzNRNUR2WjE5bURGX2N2Q1NhbjFhb3dmenJORVpFLUxtYkwxMjRR?oc=5",
    "pubDate": "2026-12-03T21:55:00.000Z"
-  },
-  {
-   "cur": "JPY",
-   "title": "韓元兌日圓匯率跌至100日圓兌820韓元，創19年新低，韓日實質匯率差距也創歷史最大",
-   "source": "BigGo 財經",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5V1pBTml5dVdqX3NEQm1DbnVnblVRejF0bXNXV0NSbi1sX0xCdkdQN0hZTVR6SjBNcmljNjJIMlhyTmdiN0FtcGtPaDZ1WmxIak40UWVRekFiLXk0a3d4TUkyNzZEOFFTMmxtUTJzR190MncyWnpvQ2NB?oc=5",
-   "pubDate": "2026-12-03T00:26:00.000Z"
   },
   {
    "cur": "EUR",
@@ -143,13 +143,6 @@
   },
   {
    "cur": "EUR",
-   "title": "歐元兌美元：存在跌破1.0800的風險 – 大華銀行",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWE0yZ1Etb0Z2OUc3bjNIemdpMzZ2WFVqcVFibG81enVjSHl2NHdXNnRJLW1iU3ZFWEF3aXdYTFBaTF84aWNvNmpDclFvLWRxMGpVRjJsbmdjblI3VThxZEtUQlFXVnpHZHhSY1Q3aEdlVG5ySGV3SldRbkZ5QWd5Tk9wWXZQNmgxUWl0ZHA3UVFsMzNKYWluZ0dQVDdyUldNd3lFVEpmVDRnZTZxcEY0bg?oc=5",
-   "pubDate": "2026-12-04T06:17:22.000Z"
-  },
-  {
-   "cur": "EUR",
    "title": "今(3)日國內各主要匯銀歐元匯率表",
    "source": "富聯網",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaklGbzBIRkk5RlM3cG9rWWxvb0xTRzV6YTVKMGFoS2xIYU43WU5aTWJGV0U5Y2ctUHRJM19FQlV2Z0x2bTRmN1ZJVVRuOFB4VFdqQ0Rrc050NUNYN2s1M2hKcklTc2Y1dGk4eTB6RjdrZ0ZfaTJrb0VtM0RTYnZFUzJrTE11NFZQ?oc=5",
@@ -168,6 +161,13 @@
    "source": "www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVRMX0k5dld3U2pMakNKbWVCNWVHTEhFQzBOSFRwSEk3NmVHX1pFaFZNa1JRZDVTdnpJZG4xVWFWakdMem1pUXZaR3M1SU1FdEdLanVSQUd3MVdNVTNlSFNSTm0td1NCeGt4STlQekVIZ3dIWS1SV002eERXZXozSG5wV25hNy1zU0xvaV85bzY5d3ZpaEREcE1EM3hkalNPMGdfUHpwa2NENlMxRmJWR2M5Tml5Tnk4R0I3TFlrdFN2WDFpcE9aZzhWd3VGQkNMcFJJ?oc=5",
    "pubDate": "2026-12-03T08:26:15.000Z"
+  },
+  {
+   "cur": "EUR",
+   "title": "歐元：美國勞動力市場韌性限制歐元兌美元的上行空間 - 德國商業銀行",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUlRqRTQ1ekdJdHhOcHVkOU5TWERONDFXQW5VNzJ1d2JUSkFNRDFLbHpzRThDZTJ3MTlaTWstZ1EwRjA5MXpJTmtScGhQbFhRSDhlaGx0T3dfU2xuLWpTMk5QdGx5dk4zbksxalUxdTZSOUtYajUtNzVueTR5OUhaS0NNeFBXMUhrTHRua3cyam5Ta0VrcjVKVk9Xb3lXWlJWRk1fZERrbFhVMlNRNE9UWmtNUjZjdDRYZGRxYW9POUtvU2ZwcFdoMmNKZVNGREVIRGF1czloMkRBelJqUy1ydkhtNnZ6Y1JIVEJUWmFUblBpT0V5T0s0cHFRbw?oc=5",
+   "pubDate": "2026-12-02T08:58:33.000Z"
   },
   {
    "cur": "CNY",
@@ -206,13 +206,6 @@
   },
   {
    "cur": "CNY",
-   "title": "離岸人民幣兌美元跌56點 本週累計下跌0.16%",
-   "source": "觀點網",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiMGxyV0QyMjcxazRzZV9mSFVrSDVpaWE5NUtkWU05UkNFQnRuVlg3djItb19FcmVUNVlPZTkzdFE3dlk5OE43QU54eUZEZll4S1ZoZjdxN0ZqT3JGYWVENl9CNFE?oc=5",
-   "pubDate": "2026-12-04T22:51:29.000Z"
-  },
-  {
-   "cur": "CNY",
    "title": "中國人民銀行將美元/人民幣參考匯率設為6.7050，前值為6.7052",
    "source": "FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcjVlZDg3LXBfcnRvQloyNGs0TzQ2SVdYakNmXzI5NllaZlhOanRFVWd5VVNpNmhHaWtubUFiakcyNjJvYWlkNkw3R0U5aHMtSE9yQjVwQldiYV9wWUFhc0pNNWgzZHNxRnJDVFNsdThJZ1lrbjFtYWhIcEdXTnF5My1fTTB4ZFZDcUdVRFhsbDVxOFNXS2JyOHR2RmM4UExlSGhDWVFGcl9tNzZ5UFlEXzFacTJvZGVzX182WW5LVWtFcEVQekRmTU9OWGVhWUtIb21tdlJjeEV3b24wZGZnVg?oc=5",
@@ -224,6 +217,13 @@
    "source": "工商時報",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03bmxpSDd4dzhjejJmX0NyYTkyQ1BaQkJuM0MxVHVSd0ZXRWx1VmhzZVF6ZjZFMXo4c3BtMk1rbUc2dkhjXzhuU19jVVpHRnZNaXZ4SHM4QWtFeW9DbDJZ?oc=5",
    "pubDate": "2026-12-02T19:00:00.000Z"
+  },
+  {
+   "cur": "CNY",
+   "title": "離岸人民幣兌美元跌56點 本週累計下跌0.16%",
+   "source": "觀點網",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiMGxyV0QyMjcxazRzZV9mSFVrSDVpaWE5NUtkWU05UkNFQnRuVlg3djItb19FcmVUNVlPZTkzdFE3dlk5OE43QU54eUZEZll4S1ZoZjdxN0ZqT3JGYWVENl9CNFE?oc=5",
+   "pubDate": "2026-12-04T22:51:29.000Z"
   },
   {
    "cur": "AUD",
@@ -283,10 +283,10 @@
   },
   {
    "cur": "GBP",
-   "title": "儘管英國PMI數據強勁，歐元兌英鎊仍保持小幅漲幅",
+   "title": "英鎊兌美元：關注1.2920水平 - 法國興業銀行",
    "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVmxYNmVIREh4QkhKSEJ3NUUwTjhnYW1CZFM5ZTRVdEN3bV9EX29ZTFh5aU44UWlNVUlRYmFaRFJKYmJzYkxESTFyalZRZVVlLUFzeTlYUGhpcHlPdHZxZk1Sbk9xT3VvT1NMTk5vZzR3RnpBSW1OUnpXbzNPMmZqWVRLWnlIeHY5WjBwNDBFZkhDMHduT204WW9tcmxVcnUwWGxSTlEyck0tSXB6cm1zWTFrX0V0ZVlLMlpObVVDOA?oc=5",
-   "pubDate": "2026-12-03T13:45:29.000Z"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUkI5LXRqaDR4TVY2bVZtQ1UyX1E0YnRseDFQZGlxd3U0R0FDZUx2Vl8yZGo5eEFGdDIybng3bldqUmkwNUZGcUk4eFhvUFN6OVJmOVNHbTNvajE2VGhWMGd3UkFzSHFfS053WV8xZS02cFRMbV94MkJJcHk0NWNjcU1KdjdqUTM1Snp1ak9meEdTdGRMQlo1dER5ZnpPQ2k2VllmdE1iYVI0ckxVaS1xR3JyYmF0UQ?oc=5",
+   "pubDate": "2026-12-03T10:10:40.000Z"
   }
  ]
 }
