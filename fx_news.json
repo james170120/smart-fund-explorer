@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:00:55.753Z",
+ "updated": "2026-12-12T16:00:25.528Z",
  "items": [
   {
    "cur": "USD",
@@ -31,17 +31,17 @@
   },
   {
    "cur": "USD",
-   "title": "升息預期與避險需求支撐 美元對歐元邁向連八週上漲",
-   "source": "民視財經網",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qS2Z1Uk9zc3paSm1CSFhCaGJoalc0akJPLUtNXzNRaDZGaVpNSjVaT1ExNVZGSXFPUlN6ZEEtNUJEQ2tVMmpydUVhQ3lXX1JGcllidkplRkFsR28tTW92N3BrRHA1dw?oc=5",
-   "pubDate": "2026-12-11T21:27:06.000Z"
-  },
-  {
-   "cur": "USD",
    "title": "美元：聯準會決策放大匯率波動 - 紐約梅隆銀行",
    "source": "www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTkxwY2c4X2hiRHV3cjByWms1N1NFa0RkeURoeEs0VjdSd1A3VEpweG1STmZ1bVNGQWZwU2NFaDNyVkZvUktHTGV3NDgtSTVOUldwdEk0NVA2SjQ2T0hzNHpEbFl4MGZmNmhXelFUaEE0WW1fVUlqMTBUTFlLdGhMUTFjaThscG5qcTVodTFKcjl6M1ItemtsTmZRaDVKZU9LQnpTNnUxLXB5Z1lNcGVtdkl4d2RlZTNQ?oc=5",
    "pubDate": "2026-12-11T08:57:35.000Z"
+  },
+  {
+   "cur": "USD",
+   "title": "升息預期與避險需求支撐 美元對歐元邁向連八週上漲",
+   "source": "民視財經網",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qS2Z1Uk9zc3paSm1CSFhCaGJoalc0akJPLUtNXzNRaDZGaVpNSjVaT1ExNVZGSXFPUlN6ZEEtNUJEQ2tVMmpydUVhQ3lXX1JGcllidkplRkFsR28tTW92N3BrRHA1dw?oc=5",
+   "pubDate": "2026-12-11T21:27:06.000Z"
   },
   {
    "cur": "USD",
@@ -87,13 +87,6 @@
   },
   {
    "cur": "JPY",
-   "title": "日圓貶值不只是利差 日本議員點出經濟結構五大痛點",
-   "source": "商傳媒",
-   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNcUxENXNzS0QtSW51dW1BNVptSHh2VVJvM0dSVEdYcHJlRWpDYjJpbVBjdXVvdjgzbzNvVVF3eHhyUVpOb0VCXzFjTzROSmU2M2xoZEZSTHpqaFg0YUJhbVZPWGl3XzBIci00WGxVWXFyekpOTUdydVNnTG4tUFhEaXQybkhYaXRBcnZtUGpPbVJBMlJhU0ZFUEVKdlRLRmdubjJ0WnZoRHR3Sk1iSWRSMllfT3JfLXYyLTF1VEJLNlQzT3hYa0Y0Q0cxTTJpQ2RFYm1jSEhWZkRjT2VpX2JMU2o1b0dhaDAySXBxSk9nbXZDNnlEdUlER1NJOWZhTWNlUDlpMHNiQUtCTHdzOExXWHAteEdqakN2UVNidUdQZ1FSWHZlVHBseXZsME5xWm4yWF9jMzRqSXRIT1RSdnlCc1ZNNDA4V1gzWmJZRVRXTkg2NTNYd1FWLVpDZG5yVXoyS25kZk15NkY4Um1QZ2tERzF1UHN5QkE?oc=5",
-   "pubDate": "2026-12-09T13:44:05.000Z"
-  },
-  {
-   "cur": "JPY",
    "title": "日圓匯率徘徊161日圓中段，美國升息預期與日經急跌相互拉鋸",
    "source": "BigGo 財經",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94dnBkRTFuT05zV3ZHaGMzN3RNQWFHRlk2VnpOOEFXWDc3YWxzck1BZzgxTFQ4cGRUYUJWQWJTX2RYWV9wczJLYWhTTFdVWC1pY3RIMlgxb3dhR2FEQ0NIX0hKYVFvMjB5OU9oR1l0dEVZV1c5S3RFU0VR?oc=5",
@@ -114,6 +107,13 @@
    "pubDate": "2026-12-10T00:35:28.000Z"
   },
   {
+   "cur": "JPY",
+   "title": "美國CPI出爐，紐約匯市日圓兌美元在161日圓前半小幅波動、美元買盤先行",
+   "source": "BigGo 財經",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aV1lsakZnMkd6QTVVbnFib2dibkR2VHVHZmJQUlN5cmFmQWNGWWVxZjl6TUpKbGZOZENOZHZRQUxic0ZsREFWeVVoaXlXRHZlalJkZUJFSFhBWm15aWZ4VnJBdDJDV1F2Yy1OV0VKMGpiY1Rlem42MjB3?oc=5",
+   "pubDate": "2026-12-10T14:35:00.000Z"
+  },
+  {
    "cur": "EUR",
    "title": "〈紐約匯市〉美元兌歐元連八週走升 利率前景支撐",
    "source": "鉅亨網",
@@ -131,8 +131,8 @@
    "cur": "EUR",
    "title": "歐元：兌美元下行風險再現 – 大華銀行",
    "source": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTBHOXhJX25CYzR2SDA4Z2Y2c0dIOWlxbUFFQ3hPSFdMWlVKQi1PNnl5RWh0ZmozZUJHMlBnZ0RsN0FoeVhDdnlaSGM0RXQ3WDhKZ1lTOUhqbEx3ZXNNZ2dOaDQ0cDhaZXB6WnFsUGpuaG9mS0NvcnJCTVZGaVM1QmJjVk9Sc2lXM3NFMnBTd183QWJDTUZKUDI4RlhfLVBCSFpYc3R2ak12MXctR3JMVTRqWDFvNVZxXzhV?oc=5",
-   "pubDate": "2026-12-11T07:59:15.000Z"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUW16bW93QnNPSlZJX2o3dUdkdEtKRkluRzNibHl4b0VOLV9LWkk1ZWVrWTNvM19kYXhDbHFBVVRIMDhSSTI4bjhzRU5KdEczWlA0a2VKWWhvSEloenZ2LTEwQzhrTWlQdENFWUJ5c3JFT0k2V280NE9ZcHBoRVExMUgyZk9wRnItNFJrSVJldGVCUU1sa2psMXZLNWcyc3VhSzVRUXFUa01iQzdoRXo2MG54dzFCQQ?oc=5",
+   "pubDate": "2026-12-11T07:55:18.000Z"
   },
   {
    "cur": "EUR",
@@ -150,31 +150,31 @@
   },
   {
    "cur": "EUR",
+   "title": "歐元/日圓價格預測：跌向175.00，接近九日指數移動平均線支撐位",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSG8xWVdzaHh0eU0zbGZjbXF5NU04MjJXQ25SUmd3VFdTUGZDR2xmbXJLRVBDTWpBU2FTampveTdNY3JFaGRUNm93ZDk5WndZVEtwQy1uZldoblc0Z0RpdEVETlRMc1NJM0M0djhnaXFDMW95YXpGNHNPT2NySk83NlRwZDBkR0E2XzhmbG1RcTVsZndDdm1oLXlLWExRSm1HMHBvb0JvZGJfdVp4a1JGeDNFc1hCR0d2STBVNkdTdFZET0lWQmpuOEJrS0dqT2hITmVOS1dWU3N1RWwxV1E?oc=5",
+   "pubDate": "2026-12-10T03:25:25.000Z"
+  },
+  {
+   "cur": "EUR",
+   "title": "歐元：兌美元的下行風險捲土重來 – 大華銀行",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXhIOUpSNFhPYlhRc21JV3dxeTZaTUo3a3RRZXo5QVZXVUc1eXdXc2xYTXpWMFBfeGRKbjBYMUtEdnAwY2RCazl4QnRlYVFRVUhTbEtuZW1JVVRaakFjS3NJSFh5QVVCaF91WGFmVW9uRGUxb1FMcVB3cHhuNUpDXzdxYnp0b05hQXlobmpkU2FVODRCb0VUY3JQd0UzZEEtOXJBVlI3X3hLRW8yODJXX282czlmM1Znb3c?oc=5",
+   "pubDate": "2026-12-11T07:43:51.000Z"
+  },
+  {
+   "cur": "EUR",
    "title": "歐元：超賣，但兌美元仍面臨壓力 – 荷蘭國際集團",
    "source": "FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV2ZWQ013Sk1KcENvUFp6b183NEdLeUZMa0ZHQ2N2VjhiMGlyS18yNFdDTEJaR0M1MGpYZmhQYl9OMWpTZFJndlJJZC1NT2FXcUl0REluNnNQbE1VaFFhV2hFQmdJLWZfODZvUjZsdmZxRDV0dFljcUFSVk9aNHhyQWlxU1kySXlWZjhNcjMyZXN6dF92cWdxVEdQelpZdVdZcnZKMkpJRkd2SHRhWnNxMk5DSldNTXN6?oc=5",
    "pubDate": "2026-12-11T13:53:18.000Z"
   },
   {
-   "cur": "EUR",
-   "title": "歐元關注連續第七週下跌，因美聯儲前景偏鷹派",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb01uQXlHOFlsaHM5YXdaNEZSUXVpS1FKU1FaeVhTMmkwRXdLY0prTks0S2YtOVRHaVpiYWNCS3pLOU9VeXlDX2pINTF6M2hjalNQenlhSUV2MWVWbzBOdG42cFFjdFpaNkNYWGxxVE1VTUhKTmluc2tsNk9PRm43aHlEOVliSXZpWm9TakhiN0wxeXB6Q2ZPUHlOMDNTR3hoWXNfa0x5OEhYMzR4RVM5c043RWg1cy1XQXVOUS1QU1FabERw?oc=5",
-   "pubDate": "2026-12-11T15:09:11.000Z"
-  },
-  {
-   "cur": "EUR",
-   "title": "美元強勢連8週走升 歐元走軟、日圓逼近干預警戒線",
-   "source": "民視財經網",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5US0FMalRQUGczNVJQRzJjVlRCVEoyRTlpM0JHX2t1X2pZQ3BPQWh5eU5RN2ExTmtidldRZ0VSSGtfS1kxeVdkR25IR1Z5QTlTOC1BX3dXb1JTMzJTdDNWVGp3c09IQQ?oc=5",
-   "pubDate": "2026-12-11T16:46:40.000Z"
-  },
-  {
    "cur": "CNY",
-   "title": "中國匯市：路透測算的人民幣匯率CFETS指數創近四年九個月新高，年內累升8.10%",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvWmI5bF9FMGpEZDhNTlFmeFplOFMzY1MxN1FwRy04UU82QU5WNFJTUVJYdFVDNjhNczZFN2VLbXAyeTd3VG9FYVdzWjdYeUItNExvLWNNMDlhS0VzSE1Sek5PUS1jeEhaTE1iLUZHdG9yMEFRRGNz?oc=5",
-   "pubDate": "2026-12-11T01:29:11.000Z"
+   "title": "年底結匯需求加持 人民幣下檔支撐穩固",
+   "source": "經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiYXlSRTBheVNoLVZkaWdHNDhIZjgyU1pWN25waHNOUERQMXdPdjZhMldhTXpyb2hHQmd4VlZCZHF5WFRMLVNxT0ZwS0NEckF0QXQ0ZzNEM3NJQdIBX0FVX3lxTE1STndEZFNaeEZfTkdKcVRoYXFFRGVEdHhLb2hROGV4U210LWxKRDk0dXhReHpZX3VzVWgzbnpxcHR2M3IyMFFFdVE4aFRCb25WSUVrZ1JFZzgxNWJ3aXAw?oc=5",
+   "pubDate": "2026-12-12T14:54:10.000Z"
   },
   {
    "cur": "CNY",
@@ -185,10 +185,10 @@
   },
   {
    "cur": "CNY",
-   "title": "任志剛：聯匯制度有保留必要 同步加強發展人民幣離岸市場",
-   "source": "AAstocks",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tOVVkOURDSlV2WTJFTWsxc21SNzZCVjlCVlFnTWdXaXgzd3lYTWVNTERnSjBjLW9pX29lUFd2WklYMWxlXy1WdGhzUHRMRmJEYk5BdXhSOFJYUzA0MVUxSVFVYTZtRlhua3YtQmdROXFwRUU?oc=5",
-   "pubDate": "2026-12-11T01:27:00.000Z"
+   "title": "中國匯市：路透測算的人民幣匯率CFETS指數創近四年九個月新高，年內累升8.10%",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvWmI5bF9FMGpEZDhNTlFmeFplOFMzY1MxN1FwRy04UU82QU5WNFJTUVJYdFVDNjhNczZFN2VLbXAyeTd3VG9FYVdzWjdYeUItNExvLWNNMDlhS0VzSE1Sek5PUS1jeEhaTE1iLUZHdG9yMEFRRGNz?oc=5",
+   "pubDate": "2026-12-11T01:29:11.000Z"
   },
   {
    "cur": "CNY",
@@ -208,8 +208,8 @@
    "cur": "CNY",
    "title": "人民幣兌美元中間價上升- 財經",
    "source": "香港文匯報",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ad2lzVFhCWUxqcjZ5VElsZjVheDZyWi1TWUY2QlBUY2hqMEE2SzZUTjJsZFBZclR2TGtVcjMyR085VVVPaUVtTDF2Nm1JOEhSOGlSTC02ZW5mRFBvdk1mVHpCeUM0bjN3ZUhTM3FMZEFOQVI3OThv?oc=5",
-   "pubDate": "2026-12-11T07:13:21.000Z"
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14VGY1NS12eVl5U3pUMm4teTg1ZUx2RzdWVFhWSDdqaW1hYXhOdEZBMkxfdFFMaktTY0RwTHZibjNjUm1weExsalF4M01nN3pweVhYXzMxOTlwZEltNGtRQU9COVBEUE90czZvRXBjb3lpY0kxZHJB?oc=5",
+   "pubDate": "2026-12-10T01:52:10.000Z"
   },
   {
    "cur": "CNY",
@@ -248,24 +248,17 @@
   },
   {
    "cur": "AUD",
-   "title": "年中預算更新公布後，澳幣兌日圓走軟",
-   "source": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU0pDOVFRQzVleEZBMXozVndJamp6Ql9UdnVpQmZGZDYyVm5kZU94SEhXM1I3NFA3NERTa3RiSnBQalJSWHNiWk9ZTlRBV1VWSmpVWTBWZm1RTGJkX2QwNGFsSU1rTlJkVFBIMjdlMENhVy1Pd2JHbHZNZFh4MHNzQUk5OG8zOVZidksybGU2TE5OR2hHSm1FWGV6U2k2amh1a2pUMEllUVI1dHRwV01LTlNueDdUYmxUd0w5ZWJzakNWVjZTVG1vVnRGWVNvU1NBeWwxNG5iaWF6LUVIbVVn?oc=5",
-   "pubDate": "2026-12-11T02:49:53.000Z"
-  },
-  {
-   "cur": "AUD",
    "title": "美聯儲鷹派立場＋AI 疑慮引發拋售潮重擊澳幣！澳元兌美元創2026年新低！這波貶勢何時才能止住？",
    "source": "TOP1markets",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaHNXUVZhaENDYkhTMEpRMXFHZHlVNHlFUGliQm5uZkdhNHpJMGJNcjA4dE9PaFFIUkFlU2FXMXJyMllGcGJnbWozYlV6Yk5WVDEtOUJubkVrV3R4cnhVeVZyX2U1T09QMDREN094X2d1aEdEVGxWejZ4X2hIaUVmRVE2ZlFSS0RqTmM4MGRQQjBHRVJuMWlFTUdQLVBtSEJUNXFXd0VKTVkxT3EzM0duZFplMV81dWs?oc=5",
    "pubDate": "2026-12-11T03:44:01.000Z"
   },
   {
-   "cur": "GBP",
-   "title": "英鎊連漲4天強勁反彈！市場緊盯美英央行利率決策",
-   "source": "民視財經網",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HVDhTUW5mOEVNQzN1TUJNLXNWY1dqaHh1Vjd5VkYtLWp6YlJNbjhpcnpHbkNQU1g0NmpwbmtWaTlMdmNJMXZCRzlla1dPQ0YtazI1aWNBMlZiUzMwNUhaOUdUUUN6dw?oc=5",
-   "pubDate": "2026-12-09T13:02:11.000Z"
+   "cur": "AUD",
+   "title": "年中預算更新公布後，澳幣兌日圓走軟",
+   "source": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWpjVjgybHI4WGswUU5JbkRLMXZWS25EWkEzS0ZISVJIbU5KZnhweTFwZFZ5TjQ1T2RrRnpnZm4yUVQxc2VEa052R05SeDVrNDFvT3lnclRHdElFbjdUdFFjUHl3c05TaWJDQWlNR3ZDREZTb0ozOEgwcWFGNVB2VzItV0IwTm5Kb24xRkF1M1Q4YktJMzBUNFlzY0xoUC1ULVlYQXQ4cjB0bHRrRkhzSzdCQklNRXlaYWdEbzdodUJxNjdiNUlMWkJSSWc0akVuY1dMbVpoUmZYUQ?oc=5",
+   "pubDate": "2026-12-11T02:45:59.000Z"
   },
   {
    "cur": "GBP",
@@ -273,20 +266,6 @@
    "source": "FXStreet",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYm1wT3YzMmxNN2s5MHl5Yzk0cndGNXZ4eGR1YnV3c1Atc1RsTE1fcjVpb3NpX09nSFAyZHJPUkcyaE5VYUphcWdEOWx5UkhMbDREaGhLSWkyTEpwS21JVnBlSjY0TVQ3aU1QT2ViNE41YWNtUEU5SXdjeHNXb01WVW9McmR6WUxKb21MZ3NJQW1GYzktaXJIb3hITktaRHA1bWNfLVhfdWdyZ1RucFMyTl9FWHhEbUx4X1RkZ1NEaGpyZHE5YXc?oc=5",
    "pubDate": "2026-12-10T20:55:09.000Z"
-  },
-  {
-   "cur": "GBP",
-   "title": "英鎊兌換｜鎊匯喘穩回升至10.19 即睇最新兌換價比較",
-   "source": "singtao.ca",
-   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOandUc1lnMlhTVjBrSFd5d0pkWDg2alFQeFJKTS1zSU9XNkM4UTZkbjk3X0JMQ2tRWFhoTGFrVlNCZzFFWnFROHdTRy1VbFg5OFl0cERPSncyRnJkTHdldHZoMXowOVItdWp4LUJvZUxPa1ByODJxTlNoU2lwQ01kSU1Tb1FTZ0NnUlF0MDJlMkdibGNQWXEzSl84VlM0dnhJRWg0YlpJdWVhMTRCMGdraEx2b1lJZDNGTVR4ZkxaZ3AxWVZyNDE2dU5kTHZWdTNxX3praHJ3WGdhS1g3SXBEQkFlV2NhV0pPd2ZneTBWdnZoVm1CLUpfSUplZ29hbjNkcTltT3NYaFNJTE43NUxtTnMtai04cVl5NTNtTWRjb3lIVEhNLXRIc1lGRVJFWDliM29hZ0Nxd3ZMT1JseW5lZGFobWpTUUhzX1JuMXBWWGhYNjVleEhETkxNUE05eXg4eFhFRERSeUpwMHNFczgwcmE5S1B0NlEzeWFSMEV0S3c3WmdwTHpQcHZQR212bHNjYzhSSmRuXzdKb1HSAYwBQVVfeXFMUHotRFlwTm13MDF2ZkNCZ0hzYWVGYXo0eGhMa3dCWElYRVFVUDdDODZOTlVNb1VJc3VMUV9sXzhKUXU1NE9JbDkzNzBnNXcxUlB6LXpuVmItNHRva3BYM21fMkVFNHNLLWp3emNaWDdwQU9qZWFZa3hBdnEtYzVBTGNaakM2d0RJZWJFamE?oc=5",
-   "pubDate": "2026-12-11T05:54:17.000Z"
-  },
-  {
-   "cur": "GBP",
-   "title": "英鎊恢復下跌，英鎊/美元徘徊於年內低點附近",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2pqamtqMHdpSzdLN3NBLUhXRWpFUkx6YkJETTdjaFkzYkJYN3F3cGNzelBLS284emg4dEZVVlJQLThMSDIxYzg0eUN3Ym5YODdsWWtaSFptdW9FcnJQMXlBdUxHSGtrMjkweUpHcXhWRWx1QXhFYW96NTJXMFc4OXdBTkxhZ1FBS0JYRTZneUNCcERTYjZsaTE2dmEwS19NcEdiV0xWTV9MNHFSQnpjZVJlbGN5Y2Y0Qm92bmdR?oc=5",
-   "pubDate": "2026-12-11T16:31:05.000Z"
   },
   {
    "cur": "GBP",
@@ -304,17 +283,38 @@
   },
   {
    "cur": "GBP",
-   "title": "英鎊：兌美元的下行動能可能減弱– 大華銀行",
+   "title": "英鎊恢復下跌，英鎊/美元徘徊於年內低點附近",
    "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLWwyeC1GWHBXZDhfc2RFSTIwWjk2MnY1TW1QYXBDZVljeXJ3RmtjRllVbDJXWVJzaFVvTF9JWUE5UXU2R3FWQWJGakVKSVExaVRDTUJISjEzZ0ZiOHlFZEVDcG9yWTUxS2p3UFkzRmtEVTRmZXFScnNLaU93eGNpcDVPRkJkLURuOEVZcmE5ZGJOdmtGQjhtRDNoNVJtRjVtM0t4TXVDTnRMQmdQNjZEbkRMTmpQbUFrbG1J?oc=5",
-   "pubDate": "2026-12-11T06:28:51.000Z"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2pqamtqMHdpSzdLN3NBLUhXRWpFUkx6YkJETTdjaFkzYkJYN3F3cGNzelBLS284emg4dEZVVlJQLThMSDIxYzg0eUN3Ym5YODdsWWtaSFptdW9FcnJQMXlBdUxHSGtrMjkweUpHcXhWRWx1QXhFYW96NTJXMFc4OXdBTkxhZ1FBS0JYRTZneUNCcERTYjZsaTE2dmEwS19NcEdiV0xWTV9MNHFSQnpjZVJlbGN5Y2Y0Qm92bmdR?oc=5",
+   "pubDate": "2026-12-11T16:31:05.000Z"
   },
   {
    "cur": "GBP",
-   "title": "英鎊價格新聞與預測：美元飆升，英鎊/美元跌破1.3000",
+   "title": "英國GDP疲軟、工廠數據好壞參半，歐元兌英鎊小幅上漲",
    "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeE1WZXBwS1lUcVFVc3BqMU1Dc1pvdmgzNGlnbG8tQU56d2dLaHlGM0FERFpQY1JPR1VqREpFdk8yZ19fYkNHdGplYS1vZkFXSE1jeTduYTVoZnZXT0NUVHBobXh2YWdUdEtoMVZETmU2V0M4TWFDLXFMOE83VVgwczZHLXV6SFJFd0tQWG02T1cybHo4aGs3Snhsdm9WUDJWb2hvQm94ZFowTkk2SjRvallYSHJMSGszVWpnSVFBWURfMXFHYmc?oc=5",
-   "pubDate": "2026-12-10T17:24:57.000Z"
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUDhVdDVuczJnLTFGY0V0VkhKTDV4SDQ4ZTBOSkhid0hoTGZJLXdRUENLUWFwam9hOHA3aW8yVm9MeTNKbkFIUDFINk1IQ3hFMWpUcTNoNHVYWElkdGNqY0hDdFZSdHYzODl5X2hkUlRkaXA1MVhMSkc1b1VMQ205Z05yMlNSX3hycW8xcHA1ck5GVGpuMmU3ZFFhSEJjdmp1UmlDbl9VSGhLNGl0WVZzeGFQeWxXZU5WaTRmSEpCYXFkWmlWelZzaG1qaE5rZUFMRG1iSw?oc=5",
+   "pubDate": "2026-12-11T08:09:06.000Z"
+  },
+  {
+   "cur": "GBP",
+   "title": "英鎊大跌，因避險情緒和美聯儲的鷹派立場提振美元",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0EyWVFGUFVQcWpXZXZURGNhOVAzQmFmeXl5alBRZjhFUnczSXRaYWxQRnNvY0RIXzcyb01SSTB3NTFpTGtYbVZkUmF5RFNzb3hZX0lTbmxNM0lYbVE1LVdCZ0IyQmxFeEpFbTgwenR2Vmk2dzNKVU9pLTZ0YmVLYlg4LXlGaUZwbEpkUlFuY01PS0RUMjY4NVRfMmFOWXAzaG9ERndzOUFFRzBNQ252UDV1WDRjaFY0SkR1SFNweDI5dS0tVi02T2ctSV8?oc=5",
+   "pubDate": "2026-12-10T17:33:35.000Z"
+  },
+  {
+   "cur": "GBP",
+   "title": "英鎊跌破1.3030後延續反轉走勢，因美元在謹慎市況中走強",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUIzeUlKRVFONnlwZGR5THFHdkZHbXd3dGxnUmVjNjlENFhTOUVxOS04SzkzbURVY21NY2JOSXBDVzlDOGY5Y2JtUjN1a09EeF9RU081dW5zN1ZHbVltNm1OazAxTjczcDJLaS1QanI2OEVQellvYUhQcFNOVjQyRVQ4c2RMXzRPQTBCZFZQdjVzdllITF9YNmJkSlVlaDZqVVpPbU9TN0hJZjhtR2t5ckdHanB4b1R5bmw4NEJqb0JmRHJIYlpXeUxydXQ?oc=5",
+   "pubDate": "2026-12-10T08:05:03.000Z"
+  },
+  {
+   "cur": "GBP",
+   "title": "英鎊兌換｜鎊匯喘穩回升至10.19 即睇最新兌換價比較",
+   "source": "singtao.ca",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOandUc1lnMlhTVjBrSFd5d0pkWDg2alFQeFJKTS1zSU9XNkM4UTZkbjk3X0JMQ2tRWFhoTGFrVlNCZzFFWnFROHdTRy1VbFg5OFl0cERPSncyRnJkTHdldHZoMXowOVItdWp4LUJvZUxPa1ByODJxTlNoU2lwQ01kSU1Tb1FTZ0NnUlF0MDJlMkdibGNQWXEzSl84VlM0dnhJRWg0YlpJdWVhMTRCMGdraEx2b1lJZDNGTVR4ZkxaZ3AxWVZyNDE2dU5kTHZWdTNxX3praHJ3WGdhS1g3SXBEQkFlV2NhV0pPd2ZneTBWdnZoVm1CLUpfSUplZ29hbjNkcTltT3NYaFNJTE43NUxtTnMtai04cVl5NTNtTWRjb3lIVEhNLXRIc1lGRVJFWDliM29hZ0Nxd3ZMT1JseW5lZGFobWpTUUhzX1JuMXBWWGhYNjVleEhETkxNUE05eXg4eFhFRERSeUpwMHNFczgwcmE5S1B0NlEzeWFSMEV0S3c3WmdwTHpQcHZQR212bHNjYzhSSmRuXzdKb1HSAYwBQVVfeXFMUHotRFlwTm13MDF2ZkNCZ0hzYWVGYXo0eGhMa3dCWElYRVFVUDdDODZOTlVNb1VJc3VMUV9sXzhKUXU1NE9JbDkzNzBnNXcxUlB6LXpuVmItNHRva3BYM21fMkVFNHNLLWp3emNaWDdwQU9qZWFZa3hBdnEtYzVBTGNaakM2d0RJZWJFamE?oc=5",
+   "pubDate": "2026-12-11T05:54:17.000Z"
   }
  ]
 }
