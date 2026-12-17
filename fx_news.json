@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16T22:00:25.406Z",
+ "updated": "2026-12-17T01:00:55.569Z",
  "items": [
+  {
+   "cur": "USD",
+   "title": "美元強升壓境 美元兌加幣匯率衝上21個月新高",
+   "source": "商傳媒 - SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNOGVYc082c3d1dDZjWjctNXZHRThBUmR3enN5UnpzalRqN0tyd0lXYWM5c2psMGlfQ0JVRV9QRFVmaER0WExBRm9yWEJiU3Frb3dGbW1TeFFDVVRtcEItRVgzQVFYd3NabXpNQnVLM1h2amRLbWU2S2diRjBHVFJOZl85OUYyV0pyYW9GWmtldjFyWVczai04OElWNVhxbjlJcHprVkViOWVOUFktczdXaGZNTlVlWDhwdTk2bU5jZ3IwR0JWNl9hTWY5eWtZNG9CQzJFVE9pVU1zNk9VMExZbUlJVlZtWFJ5LWdGX0hXZlZGZGVZc0RneGFYdzMwUWtmWTdyNDZNR0hyT0RzOWoyOURLSjF1S084anR5RDNDZDl5M281QVZ5a3ZoTEFWZDNWQmpteGZpMWpCZ0tUb1VxSjRIZHQ2T0t0RlE?oc=5",
+   "pubDate": "2026-12-16T22:37:06.000Z"
+  },
+  {
+   "cur": "USD",
+   "title": "國內匯市：台股強彈帶旺匯率，台幣週三止貶回升收33.098元，市場聚焦央行決策",
+   "source": "富聯網",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2RWRUFSaFpxb2Z4clFNbGdfV1hPTHR4R0FkOU5oU3FIajFqVlVRd3lwOUtHdV9NSi1IUk5Yb3d0N2M0NUFxOE9wd0k2bWpvSTRiUU9FYUFjZ2NXaWcyQkJZelB0ZWROMF85N0JMYUFsTjd0QVlfZjNiVVo1eVZGWDZpLVJfYUpZ?oc=5",
+   "pubDate": "2026-12-16T23:00:00.000Z"
+  },
   {
    "cur": "USD",
    "title": "ING：美元短期強勢難擋 聯準會鷹派立場增添升息風險",
    "source": "鉅亨網",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44RTdvZHdycDdsQVdlVlhTUXFkWUdOeXQ4UG5VNlhjLVFLR3BuWVJxLWRfZ1FmYUNNajFpTU9OV2lFX0FuM3RtZFR5c3J5dlU?oc=5",
    "pubDate": "2026-12-16T09:10:06.000Z"
-  },
-  {
-   "cur": "USD",
-   "title": "股匯雙紅！新台幣隨台股反彈 央行理監事會議前夕收紅",
-   "source": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hMUw0cnctZDllcFBEMjNTWDFtZ3lVVjM1N2RNbnNuTEdlNF9vN0VwOTJmRkFrRFpkVEpHb1F5Ym54bm5kYkFXSk1wcklRWUxZcEl4WnVablYxTWhYdG5B0gFkQVVfeXFMTzVMdjMzMUIyOTdaRkQteTAzMjEzYXdMMWg0S1paMFZBVzRPb2Z5SnJRc1g3WXVuV2xZeTMzVVlXZmFXWTRrWFJpRF8tRFh3Q1JZTzY0aXp3cFVYTVBnVU0wVkxQeg?oc=5",
-   "pubDate": "2026-12-16T10:30:26.000Z"
-  },
-  {
-   "cur": "USD",
-   "title": "美元走強代表什麼？美元升值如何影響股票、黃金、比特幣與全球市場？",
-   "source": "Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXhKbTVBX2ppaHpjX1UzZFNSbVRqb21HQm9mc0VDRkszWWNVU2ZWT09pdEJYN1p2STRKUkRZVmNqVWEwWjhYa0xMckpjZWttS0w1YjRtXzBGZkpicUZnZVI4Zm1aSWNCeU5zVTRQTWU0TWxSODJDWXp0elBfWVYwRGRRSXgyX2luVUQ3cWVyZF9nVGdUMEcxcXZpaw?oc=5",
-   "pubDate": "2026-12-16T07:31:07.000Z"
   },
   {
    "cur": "USD",
@@ -31,10 +31,24 @@
   },
   {
    "cur": "USD",
-   "title": "國內匯市：新台幣匯率週三(16日)以33.098元作收，升值2分",
-   "source": "富聯網",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTVRVZHNpa3ZTdkMtQ25rVGVlcTlYa25ralVyX3ZucVhoSXh4em5HMjZiUlhLN29aSHB0RG9VMkFsZ21jalltVlg4QWJlc0todERlWHpfaEh2aHpaRUN4SVVycjZVVFBuY0IxUjR6VjY0Nk5LcmpXWDZhOGQ3am5OSjUxT0cxSTlx?oc=5",
-   "pubDate": "2026-12-16T08:00:00.000Z"
+   "title": "美元走強代表什麼？美元升值如何影響股票、黃金、比特幣與全球市場？",
+   "source": "Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXhKbTVBX2ppaHpjX1UzZFNSbVRqb21HQm9mc0VDRkszWWNVU2ZWT09pdEJYN1p2STRKUkRZVmNqVWEwWjhYa0xMckpjZWttS0w1YjRtXzBGZkpicUZnZVI4Zm1aSWNCeU5zVTRQTWU0TWxSODJDWXp0elBfWVYwRGRRSXgyX2luVUQ3cWVyZF9nVGdUMEcxcXZpaw?oc=5",
+   "pubDate": "2026-12-16T07:31:07.000Z"
+  },
+  {
+   "cur": "USD",
+   "title": "股匯雙紅！新台幣隨台股反彈 央行理監事會議前夕收紅",
+   "source": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hMUw0cnctZDllcFBEMjNTWDFtZ3lVVjM1N2RNbnNuTEdlNF9vN0VwOTJmRkFrRFpkVEpHb1F5Ym54bm5kYkFXSk1wcklRWUxZcEl4WnVablYxTWhYdG5B0gFkQVVfeXFMTzVMdjMzMUIyOTdaRkQteTAzMjEzYXdMMWg0S1paMFZBVzRPb2Z5SnJRc1g3WXVuV2xZeTMzVVlXZmFXWTRrWFJpRF8tRFh3Q1JZTzY0aXp3cFVYTVBnVU0wVkxQeg?oc=5",
+   "pubDate": "2026-12-16T10:30:26.000Z"
+  },
+  {
+   "cur": "USD",
+   "title": "新台幣兌美元收33.098元升2分 盤中一度貶至33.19元",
+   "source": "鉅聞天下",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xcWxoTnF3YVRpOVJhMVZxdnljeFNMWEtraG5MR2czWU9WOTRHNzROekFGdFl4RElNOUhkWnFHQXBEaG9obDNuWlRjRFFfNXl3Sk03SmprcDNVejB6amc?oc=5",
+   "pubDate": "2026-12-16T21:00:00.000Z"
   },
   {
    "cur": "USD",
@@ -42,20 +56,6 @@
    "source": "AAstocks",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BSnRMOWZpbktfNlItYkl2eFlwTHJSTnFqYVA5bUZUSlREUWQ5MngwZ0xOeUlfM1hHcWgxdDR3Zm15ZVhKVTRxNWRRZGpnVV9vVFFSbDZPT0xQNklrNEtyVldaNWNOWEtuM0FEY0wzSQ?oc=5",
    "pubDate": "2026-12-16T07:50:00.000Z"
-  },
-  {
-   "cur": "USD",
-   "title": "白銀/美元(XAGUSD)匯率, 走勢圖, 即時行情",
-   "source": "Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPc2xwNTZTbFI3Z25zT3Vpa0hWdzZpLTBZT0tGREdtSFVoODk4RTNqdzBHT21DUFNNWUpOZ1oza2cyVHlfTTBfajlacVZhNUxSNjdmY2xTd21Zb3VOLVFPQ3VTeE51OWtpVi1vQ2JDOVdiclVNaEZhbTF5a1EtSUdGLXpGUkhrZnJRY29KVldodkFqdWYzN21zSEo2ODl2TWYzWjJVeWpCTk9yU2QtTTVBckhIR2JNMUE0TVh6bktlUnBad1FqR3dRbW9rc3pDelF6cmx2UWo4RTJ2QTFGQkdpbXJYZ1AyNWFlaUJSQjlzNzZFYnR3Z2ZpQjdkRFc0bVBGeTkyUUlZVzlPTjB1aFo5REk1ZWR2OXZ6OGw5bzVIa0czNXRpeUxOMUVta0NVcEE?oc=5",
-   "pubDate": "2026-12-16T03:43:00.000Z"
-  },
-  {
-   "cur": "USD",
-   "title": "股匯上演逆轉秀！新台幣收33.098元年底兩大因素支撐匯價| 金融",
-   "source": "太報 TaiSounds",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IcFVBZTlzSFN5T05uNTNTeG5MXzBhWkpCTDFiYVpVQVlQQ0hsX3gwN3JUOG1kMUE5MnBDaDdXX3pST0xRNVp4UV94cVhLWDlVa1djSy1JSXFULVZI?oc=5",
-   "pubDate": "2026-12-16T10:52:22.000Z"
   },
   {
    "cur": "JPY",
@@ -73,13 +73,6 @@
   },
   {
    "cur": "JPY",
-   "title": "摩通看好2027年日圓走勢 料2027年底美元兌日圓將達150",
-   "source": "AAstocks",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44c0poNlFkNDlQVVpldHhnMkNIakQxSHlxbGwwMl9lYlhyTGZRcnZmek9LM0RDekRYWUpUQjgySkVzLU1icFVsSGNubl9jYm1xS0QtckxqVmJYclZabmlJc01jdUhpWDdDWlRqZ0s3MVFUc0E?oc=5",
-   "pubDate": "2026-12-16T09:42:00.000Z"
-  },
-  {
-   "cur": "JPY",
    "title": "日圓走勢怎麼看？利差、干預與換匯成本的完整框架",
    "source": "Mitrade",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUxHVU1lN1pkRDhPTkh1c3ZOUGUwMFJWdG0yWExiMVhKLVRYaGRkUjJQRHF3TlE5eGt1a0ZHRUZZY0xkLWVXNlRHV3U3SXhxMlRiVXB1OGdoRWRuYUxtci1MQzFRc3lmMnZzT0NwU0w3cG1GNkJjUHMzY2ZyVDFtMVBwb1NjZ3E0d0pQanoxaWVQWHc?oc=5",
@@ -87,17 +80,17 @@
   },
   {
    "cur": "JPY",
+   "title": "摩通看好2027年日圓走勢 料2027年底美元兌日圓將達150",
+   "source": "AAstocks",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44c0poNlFkNDlQVVpldHhnMkNIakQxSHlxbGwwMl9lYlhyTGZRcnZmek9LM0RDekRYWUpUQjgySkVzLU1icFVsSGNubl9jYm1xS0QtckxqVmJYclZabmlJc01jdUhpWDdDWlRqZ0s3MVFUc0E?oc=5",
+   "pubDate": "2026-12-16T09:42:00.000Z"
+  },
+  {
+   "cur": "JPY",
    "title": "美元/日圓(USDJPY)匯率, 走勢圖, 即時行情",
    "source": "Moomoo",
    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNb0dMMEZISVpQTlFSTUxpMktQcU5QNVpQWTFHSlNvV29ydmlNOWhael9CY1hUT0JrR1BTYmk0LXhEeFE4MVZoUVhKMDNXZ1pfa01DRl9LelJtbGQyZkt2dEFhSDdLTGVlSU5tLUhvZVBUWWJDTUhCVnREUkRMSTZvTE1JeVBDUTZpUFNOeFJVQ2tpaW1FZkRrQm1sUGlvRmFNTVprelZiWWx6WjJVcmpXelBQQ2pZaHVNejE1QkVIME9QR21abzc3N1lLSDNpdWwxSFlCWGk5NXBRVnlRbUpndTBDbWFvUWw0VDlVTmwwZGxDWE5xeHl1RTRJNVMzUW9HamoyTlpoU2VkczFHQjBzTUJfcy0xb0pnU1R3RU04bmozS2RMQ1dveGhlUGY3SVR2YzhsVVAxTXc1bFdlcjI0?oc=5",
    "pubDate": "2026-12-15T16:35:52.000Z"
-  },
-  {
-   "cur": "JPY",
-   "title": "同享AI紅利匯率卻不同調！韓元今年跑贏新台幣與日元 南韓晶片商匯回資金是關鍵",
-   "source": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84UUEtT3BxTHpNeGRsenBfMGJDallBc2Z1UnJKdW5mWkNaSkdnbG1Ea3dhSDhxdS11SUhnd2FlZk1oLXB4ektEZlJRZmt6bE0?oc=5",
-   "pubDate": "2026-12-15T16:31:42.000Z"
   },
   {
    "cur": "JPY",
@@ -112,6 +105,13 @@
    "source": "BigGo 財經",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WUm83NHZ6TU9iU3dTRVlBZTU3ckhWSkVkbi05dDZoeEFPWk8xU0dfNFNuWmhHeGViV2dTUldWd244R1Y5UWRPcTh2LW9LdU9mWVJZeFJ0WmtQcUM4LU85YnR1a0NpaTNKbVpjS3R2M1JURXlyU0dRc193?oc=5",
    "pubDate": "2026-12-14T08:55:00.000Z"
+  },
+  {
+   "cur": "JPY",
+   "title": "韓元強勢與日圓低價夾擊，韓國政策性銀行轉向力挺出口企業",
+   "source": "BigGo 財經",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yOE9UazlYTTgtdDNOaDQ5YnN5c1MxTzctNEdzeGx1cmR6SkM0WDQxbThfbmpub1VYOG1teVM3RUFhSzBMdk53Vm5kUXdNcDdxQnd1UnBzZGhKMk5maUY4dU1fM3huVENPWWZybkZHU2pudF92S1FrYVlB?oc=5",
+   "pubDate": "2026-12-15T06:35:00.000Z"
   },
   {
    "cur": "EUR",
@@ -192,10 +192,24 @@
   },
   {
    "cur": "CNY",
+   "title": "人民幣貶破6.7 兌美元創逾兩個月新低",
+   "source": "優分析 UAnalyze",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pODJPekoxSTVWclhQTG9XWkVMSmtRbWNIRUNEZjIzaVlEdlNUQWpZTmZseGtIRTRxYVBxelNqaXNHWGxyTFpBRUZMeEVteVhsRU84dXhB?oc=5",
+   "pubDate": "2026-12-15T03:56:00.000Z"
+  },
+  {
+   "cur": "CNY",
    "title": "中國內需疲弱房市未見起色 德國商銀估人民幣恐續跌數週",
    "source": "商傳媒 - SUN MEDIA",
    "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOSG9ITi15SDk4V3daNDczcHRoZWpSQkwzWGo3b0tpWDNoWDVZT0hUb2FRemcyWHMzYmhOUDZ6WXQ3VlVBSHJWbHJFc05fZHFQS0VOWkJveExTUFFDaGlINFRMaGR3Z2FyNFgwWTVtcU1GWUEtU0JZRVpjOV9Kd2FPaDV1alVEUGRKLXk2aFVaTms4MHY5enNSTExPTzlsV2lhZ0FTMEJTek4wTjNwdHZ1bHZzcE9HZnZnWFBNU3RBSXRXcmtDTXdmeW5NLVE5YjBuZlREaHZNUnBEa0c5UjM2eFJubHFqcUl4RlByMUN3Y3NRLVhEMWlBVFZ4QjFSWVA2RzBXS0VLSnVSVGtRTWdKRk1HU2JybXA4bzNKTzYzS0VfdFhOTE5aVXVMUFc2MU5xdWQ4MWlJaFdOTWdGTTlpcGxsUjFTWXdoWFZlQ0RxT2xTWGxMUlE3QlNXYXpiaVdYTUhTeC1HaFcyYlp2dk8xY1oyUHVMSUlzWXZtMDB1M0k0aWtneEloVnVZMHhoZ1k?oc=5",
    "pubDate": "2026-12-16T01:30:11.000Z"
+  },
+  {
+   "cur": "CNY",
+   "title": "港交所明年3月推港元兌人民幣期貨 首年交易費五折",
+   "source": "BigGo 財經",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JN1kzVVVNandvWWJoQ1RvbUF5NEVHR2Zfb0hrOUwwTGxadndTQUV5amFtTjQ1RURjWFhPTjI0X2l0NGljc2xQZjlJWmZNaE9QNjJteHQxQlFaR2hsY0VJSUZ6VkpGSnpaVmtiM1JaekdrNnMyS0RpWjR3?oc=5",
+   "pubDate": "2026-12-14T09:55:00.000Z"
   },
   {
    "cur": "CNY",
@@ -206,24 +220,10 @@
   },
   {
    "cur": "CNY",
-   "title": "中國匯市：路透測算的人民幣匯率CFETS指數創四年九個月新高，年內累升8.25%",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWSUxzdGNoV2hnTFVhRTBnblVuSG9ibUg5dnd1SkxYaWJNV0U5WVpIV3Q0M2RGN1J0Z0ZBX0hKVFJKU0dkb090cVgzNEhzZU1UMi15eHRsWHlOSy15cWxVdEJQcWRwWnRkTlJDY2FQYnp5MkV0QmtB?oc=5",
-   "pubDate": "2026-12-15T01:27:55.000Z"
-  },
-  {
-   "cur": "CNY",
-   "title": "中國匯市：外匯交易中心人民幣匯率指數上周均上行，CFETS指數漲至105.92",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoeWwxY1VTcklsYV84Q2FNbGR6WWtlWjhCalRhUk9xZUttYlJ6MkgxR01tZGFNSUlfVWJycExxVXRuQ05vcEZ0cGMxVWtsWjIyQVBwaXBuWGJLdVgyMHpYWklURjdhVm9RcDk3NzFPX2ltUVRwT0FF?oc=5",
-   "pubDate": "2026-12-14T00:48:09.000Z"
-  },
-  {
-   "cur": "CNY",
-   "title": "人民幣貶破6.7 兌美元創逾兩個月新低",
-   "source": "優分析 UAnalyze",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pODJPekoxSTVWclhQTG9XWkVMSmtRbWNIRUNEZjIzaVlEdlNUQWpZTmZseGtIRTRxYVBxelNqaXNHWGxyTFpBRUZMeEVteVhsRU84dXhB?oc=5",
-   "pubDate": "2026-12-15T03:56:00.000Z"
+   "title": "美元走強下人民幣三大指數齊創新高，「去美元化」並非主因",
+   "source": "BigGo 財經",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96RHZJY0pmeFlYcS1YNEpCQVB6VFBjcG9MOHpHOVB0M3hoVXE0bWlKcVRoNlZGYWsxRmZPYl9tUmlGcEhueXVBSVN4bG10cWcxMW9YUnFPTVlmb3BEb0M0SDBCbWFBNk1KSGRLQUZfU1RrTG1FOFBWc213?oc=5",
+   "pubDate": "2026-12-14T07:36:00.000Z"
   },
   {
    "cur": "AUD",
@@ -241,13 +241,6 @@
   },
   {
    "cur": "GBP",
-   "title": "英鎊兌換｜鎊匯再跌創20月低 即睇銀行找換店最新兌換價比較",
-   "source": "星島頭條",
-   "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPR29rSUhiTjVjbU9CeXR4Uk9iZERFb3psLUZ4dkRzV1BSTEpDOThOV09mZHQtVzZsdHJGQnZicERyQVUtUWFsVXQ0cGxyVFJpOWdBOVpxcmN2NWF5dTM0bHVtY3hVZGxlX0Q1eHZrS3g4ZThYTUs2Nlh0WGYxQ3pqTDNIMDZfXzViSjYzcG5Bb1NCUFhhODVNVmlkSHBJbmtBcG9hd21IQWFyQnRxcUVQbUpobmo1V1NzMVZPdXdOX3dXb0p4SkRTYm1WNFN6aE9jUWFjdUZkZ2VZa2Q5cFB5Y291dGR5RlBQUEZoS2Z4ZDUxSTYyc0hfeF9CUFlRbEZsZkN1bWlVbnltUE1WWDE2c1NnS2hJajhuRVRLQ1NtZGdpOG1FTmtWLWJjVWZQZzNDeDRKMUZXb3JNd3ptX1lpb0hLUW1zcDRqaVdwVktVcE4zblV4WFd4YV9meFZTdUVyWXp0cUllMGxRR08wNWNoX3RSbS1RZFJkRU92Tk14NEFoM2FyeGQ5QXVB?oc=5",
-   "pubDate": "2026-12-16T05:27:22.000Z"
-  },
-  {
-   "cur": "GBP",
    "title": "英鎊價格新聞與預測：英國央行能否阻止英鎊/美元下跌？",
    "source": "FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdnBCZDdQOGs5djNTZ1Fhd1Zhd3NlcnAteXladDhpci1pMF92OXBUSTJsbnc4TW1nb0ZjQUZ4c3o5S2NoVGpyN2htY1VNbUwwWU5Ebk94ZWhQd2pwdE05eEJfTGxsaG9ZX0FZTzVta1ZfMXZteHZQQUhZV2VEMnJQUUFrQXlPSTc5a1BhZVRodmVzM29KTlVaVVZFeUtnUEs4eE9fRE4wNHlueGVxcnpfOVRmN0htUVV1dFhldVNTOHJ1cUFEQjZyX1FINWdNUUE2OFE?oc=5",
@@ -259,13 +252,6 @@
    "source": "FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMTRTYUQ0Z0s2MldOeXEwa2RqSlR4RWpYYTJOc1gtMDY1UktiZ0hlZjVrcHpQdzFyaHhEQVlVcWp4UWNEaHhmNUJyRWFUS3F6VHI5SjdqMWRrX3VGUkFXaDd6T3VZUlEya09kdnYyeS1SdlRvdk5Lcm16M0V6VGphckMydVEyWjI4dFdpOGsyZU90eURsQUJaUVBkMHNWVDFDb0RyMXRRb3ZwV29PSExmZzNZbkM5bWkwMXlaV3N2dTd3Z0lXNnhFcDRoOA?oc=5",
    "pubDate": "2026-12-16T11:52:53.000Z"
-  },
-  {
-   "cur": "GBP",
-   "title": "英鎊價格新聞與預測：英鎊/美元跌至1.2900下方的八個月新低",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmsxVElEcFRnaGJ0VzkyeUJKMXZuWFExVjd2ek41UDhDZXBvRWF6WFdqWl8xa1NGcElQZXU3NVAxWU9ZVlVaVkxuTjhVaFQtdmlOQlI1ME1UUkViVXo5UGpvUWxzREZSTGZ1UTA2OENHVHpWMVl4VDVWTkxCWkpyMkxudVFBLVJxcWpTdHBacXZwckk2bG5WQm9XeTVzTnZKQkZtb2RiclVOSXM?oc=5",
-   "pubDate": "2026-12-14T11:29:18.000Z"
   },
   {
    "cur": "GBP",
@@ -287,6 +273,20 @@
    "source": "FXStreet",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGc0M2lHcFU0SmJxcHFSN1RPcXlaTk0zT2FraWh2Yjg1aGdkWFR5emM1d1cteDgzUkJ2VW9yZnFEdXhvMHJlS0xibFBmaWp3NDZMNEh4bzVoaFlSTmdtc3NJS2ZDWHF1YTBGaFVPczE0Mjc4enpOY2swcDNOY3pmWXpyOWZ1Vk5KQThCNFZVNUM3cnpTbGt5ZzNGT3hIQ01Gb3FPanhB?oc=5",
    "pubDate": "2026-12-14T09:03:37.000Z"
+  },
+  {
+   "cur": "GBP",
+   "title": "英鎊兌換｜鎊匯再跌創20月低 即睇銀行找換店最新兌換價比較",
+   "source": "星島頭條",
+   "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPR29rSUhiTjVjbU9CeXR4Uk9iZERFb3psLUZ4dkRzV1BSTEpDOThOV09mZHQtVzZsdHJGQnZicERyQVUtUWFsVXQ0cGxyVFJpOWdBOVpxcmN2NWF5dTM0bHVtY3hVZGxlX0Q1eHZrS3g4ZThYTUs2Nlh0WGYxQ3pqTDNIMDZfXzViSjYzcG5Bb1NCUFhhODVNVmlkSHBJbmtBcG9hd21IQWFyQnRxcUVQbUpobmo1V1NzMVZPdXdOX3dXb0p4SkRTYm1WNFN6aE9jUWFjdUZkZ2VZa2Q5cFB5Y291dGR5RlBQUEZoS2Z4ZDUxSTYyc0hfeF9CUFlRbEZsZkN1bWlVbnltUE1WWDE2c1NnS2hJajhuRVRLQ1NtZGdpOG1FTmtWLWJjVWZQZzNDeDRKMUZXb3JNd3ptX1lpb0hLUW1zcDRqaVdwVktVcE4zblV4WFd4YV9meFZTdUVyWXp0cUllMGxRR08wNWNoX3RSbS1RZFJkRU92Tk14NEFoM2FyeGQ5QXVB?oc=5",
+   "pubDate": "2026-12-16T05:27:22.000Z"
+  },
+  {
+   "cur": "GBP",
+   "title": "英國央行與日本央行會議將至，英鎊兌日圓持平",
+   "source": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT1hpM295Z3hPclBPRzRqT3BXT2d2Q0lFY2c5bWVfZXM5dl9yMnJxZTNXWWY4ZGRLTjYwVFlwQVcxbW1xVlctR0szY2NvLWthdHkwUzVTOHBpSDRlV2RlM2JveXJoMkZpZm40TnpzSE9WT28xUGF6R1lXUWRFalRiMzhkYW80UEtmQ3JEZGtfbHFqZVpBeFlIeEs4RFVwZnVyVTlhRGFmT2p1aG9GMzc0OFlQeXlod3E0TktyU3NwelpLc0ZkMFB0WVAzM2FJTjBJTmd4N3VhYTI0UQ?oc=5",
+   "pubDate": "2026-12-14T12:50:22.000Z"
   }
  ]
 }
