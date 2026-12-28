@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:00:25.523Z",
+ "updated": "2026-12-28T10:00:26.279Z",
  "items": [
   {
    "cur": "USD",
@@ -10,17 +10,17 @@
   },
   {
    "cur": "USD",
+   "title": "《新台幣匯率》今日美元兌新台幣最低為33.03元",
+   "source": "富聯網",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTy1lSXA2a2NBanRjazFjRW1rVjFoS1JUc3VNejZpODZKc2RITXBHRzRGSHF6ZzFTbklrQXBsVjV1ZTFIN1ZfSHZZYTVVdGdETnFjR1Y0Q1JTN0UzMmdZNWVkUHpub01mcThTQzlPcV93YnBkVW1OX1FnamhPQ1RMRmJpc2tDQlpx?oc=5",
+   "pubDate": "2026-12-28T08:12:00.000Z"
+  },
+  {
+   "cur": "USD",
    "title": "出國換匯善用外幣 ATM 日圓最受歡迎、美元居次 | 外匯市場 | 金融",
    "source": "經濟日報",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdjlDS0ZQLVhMYkNKa3pfYXJ1UDNJYlJ1eHY3WGtoalNnbVlxTU1OdF9saVo2ZnpadmNqZHlLcmtiNXRlUE1ZU0NuNFpLRlY3MHBmTVpVVG15cGdSdmlNamFORDZiSnNVNFU3cUQwUFF3TUNJN2M4?oc=5",
    "pubDate": "2026-12-28T04:49:03.000Z"
-  },
-  {
-   "cur": "USD",
-   "title": "國內匯市：新台幣匯率中午以33.043元持平暫收",
-   "source": "富聯網",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTXVCbkVaSmJfNTFpd19WV1k3alk4U3h0cGsxNmE4V0lwbzhYMGQxS3ktN0lVcXlna3JvWWUySnFpWHZtM1pETFpoNXZFQmJKM1ZPNUFPVXhPLWFia29VZVpvM0dBT0hwOUxyN1pQeHVCcGVZV21uQlFRVHl1ckFNNGtIYnlCSFZv?oc=5",
-   "pubDate": "2026-12-28T04:01:00.000Z"
   },
   {
    "cur": "USD",
@@ -31,31 +31,38 @@
   },
   {
    "cur": "USD",
+   "title": "韓元穩守1,330韓元關卡，年底美元賣壓抵銷股利匯出",
+   "source": "BigGo 財經",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IakgtTmRFN0dQblhWWUozM29scVZLLUFfUGU1ZzNacnZ0TTRDQVhNQnZsNEVkdGhrOGwtMndBMnpPaUU3VkVtVXBIZUl5d01uSGVnMWJkZzVrLW96RE96RWtHalhoelpyUlA5T2FzME9xMXFNRmtaQ1h3?oc=5",
+   "pubDate": "2026-12-28T07:05:00.000Z"
+  },
+  {
+   "cur": "USD",
+   "title": "國內匯市：台股收黑、外資逆勢買超，新台幣匯率週一量縮小升1.2分收33.031元",
+   "source": "富聯網",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUdJQlNRM2dfXzdYemhmZEFQNE50Y0ZTcGJKX2l5X19Da1Z1Nngya1NPVmxLN09jNzA1ZlU2My1CbDJYaTdkeF84N2Z3alR4YjNFT0FuZWFyb290bEhjR1JvcTI0SDlkeW0zSXQyd1J5bVpJRzFBZ0VRQ0l5WlUwekNPcFhTRzMz?oc=5",
+   "pubDate": "2026-12-28T08:12:00.000Z"
+  },
+  {
+   "cur": "USD",
+   "title": "國內匯市：新台幣匯率中午以33.043元持平暫收",
+   "source": "富聯網",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTXVCbkVaSmJfNTFpd19WV1k3alk4U3h0cGsxNmE4V0lwbzhYMGQxS3ktN0lVcXlna3JvWWUySnFpWHZtM1pETFpoNXZFQmJKM1ZPNUFPVXhPLWFia29VZVpvM0dBT0hwOUxyN1pQeHVCcGVZV21uQlFRVHl1ckFNNGtIYnlCSFZv?oc=5",
+   "pubDate": "2026-12-28T04:01:00.000Z"
+  },
+  {
+   "cur": "USD",
    "title": "日圓走貶，美元兌日圓一度升至162.28日圓，但干預警戒使漲勢受限 東京匯市早盤",
    "source": "BigGo 財經",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55VGRWWExsLVNnV3BKbFZOaWdIZWNqdE51Rml6c2FzNWZXUXVTZ052b3B4WEJ2aXdEWjBfV2FrcGJmRnJncnFjeUVYdG90V041MGhPNFpaMWhkVFJPVXh2TFZmVzNHTHVOZlRzUkFuM3MxS3cxTWJfTXRn?oc=5",
    "pubDate": "2026-12-28T04:25:00.000Z"
   },
   {
-   "cur": "USD",
-   "title": "國內匯市：新台幣匯率今晨以33.040元開盤，升值0.3分",
-   "source": "富聯網",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2lkclI0VnFKZE85cGR2YWpwaG5JSEt0WGxzYU10OU54dF94VmhKVFpWOXc2V0xOZVo0N2p4UUpRVGRaOHRHNndSOHBIc2FlOEhaa1d0bDh3eHY0c0xYVW1DZ3lEREtYX0x6cGxoaDRSclBKNXJ5X0JyNG9pdmoydVJObzY1LU5J?oc=5",
-   "pubDate": "2026-12-28T01:01:00.000Z"
-  },
-  {
-   "cur": "USD",
-   "title": "歐元今年兌美元貶近9% 恐創11年最大年度跌幅",
-   "source": "優分析 UAnalyze",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQXhIR1lyLTZIYUFVR3ljWk1CN2IzQmRrc1dNdVBjemtvbm01aTJrdXpGUEhQMWFxenpibXZ6V3MwanMxek9ka0pXRERWRkxlZ05PUU1B?oc=5",
-   "pubDate": "2026-12-28T01:53:00.000Z"
-  },
-  {
-   "cur": "USD",
-   "title": "金價連跌3周恐創13年最慘！專家曝「3大關鍵」明年站回4800美元",
-   "source": "TVBS新聞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zSHhvU2VPMmV1OWlsM0l1WlgtMXNrR3NMM3NDRTRlajZqcE9YWmxIQzBDVW1ObURJX04wbUktUXRsdXA0MXJnSlFKbFgtc1k?oc=5",
-   "pubDate": "2026-12-28T02:29:00.000Z"
+   "cur": "JPY",
+   "title": "日元貶至5個月新低 日銀警告匯率走弱推升通膨風險",
+   "source": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNX3JGTWZQOHE2N3hpWVdnNEY1MFI3S0szS3EtWFF0Y0ZhdkNiYzB1QVpObEtjZk5KemNiMmExSHZja01TZ1hFd1VQOWtYWXFvbzA1ZGpYcE42UUNsdk1GOFlCdUloYTRBVzdnd2VIYlM0VmdrTEtpQTZBeHdoVXdFMndkZi1CUEtVWkNWY3ZPTi11MEFYXzFkdUxzdy1ESXhXVEcyYVBPdU1JVnY0SDZTRkh5MFlsSEJEenlQNWFTcFprMk4wM3JVelpQN1hXSGhxRVpZeVh0SWtKLUxveEtxNFNtVU9GeGtVcDFCTjdDcVp2Ql9Lb1J3UHFvTi1kT0RoUE5Rak1Lam5wRzUyVS04YUtpWTBDODNzaGZKb2ZnejFuOVdXUnNrOEVPMkE0SkMzNGt0UW9XcmJUZEJ1Nk1HM281dXF6LVV5OFBLLUJoWTRIemJuY2ZTWWM0dXJ0c1dYS1NaMmRR?oc=5",
+   "pubDate": "2026-12-28T07:26:54.000Z"
   },
   {
    "cur": "JPY",
@@ -73,10 +80,17 @@
   },
   {
    "cur": "JPY",
-   "title": "美歐貨幣政策分歧擴大！歐元恐創2015年來最大年度跌幅 日圓面臨干預風險",
-   "source": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XV0drdjlCVHFHanVpMHQ4NjZkcGNHSUVRbzBFMEV3ZElfU1FwdXkzNjlYN1htMVk5LTQ2REdmTzIxRkZCWFpoNDUwZnB5WVlfOHlZVmpSYlRqTzZqOVdv0gFkQVVfeXFMTnFuLXo3MXBYZ3djYkNsWmFzMmU0Y3JMQ3c2QW0zLUlhZkE1QURjSnJzZXMyYWEtclFxRGdMNlRLcVIwMGR3MHNZSVNlT1RWQnZPUDFJMXJqOWE4V256MEhpSmFWdA?oc=5",
-   "pubDate": "2026-12-28T02:32:58.000Z"
+   "title": "亞洲外匯：日圓逼近五個月低點，日銀示警匯率貶值恐推升通膨 作者 Investing.com",
+   "source": "Investing.com 香港 - 股市報價& 財經新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyalRZZGZGdjNDTS1PVlJPOERSY3Y1MkM1aFBCZ0c2MExycGdKRDNLdlVVV0loVERUM0lYTWxVY0NQWGZndXRGNnhVRGRuZlZvLWJQbGRRaWRzRmltbHJjQV9KSzliTUk?oc=5",
+   "pubDate": "2026-12-28T05:05:15.000Z"
+  },
+  {
+   "cur": "JPY",
+   "title": "日本央行示警日圓貶值推升通膨 12月會議意見揭升息考量",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOMjhXZ2loaU0zWGREUkZBYklSY2xwT0hueUt6M2MyTTRQVjZvRTR4c2o5QzJNRVB5MWlVS2NpbDRTQTdVOW9KdmtLekJZcVlIWmFxQ1pFM0VoZFh4azNkM2VEemFyWkJRMVdVdzl5aWZ1TEZ4YkZ0dkpkQzVjRURPaWI1VWhSYnJwWDhmck5tUVpZU01nZS1ZYjNqc0NNcGNqbUlqQW9Pei1KTGxPTXlLVXlQR0RKdWVIU19EMDFQcVVuRTNlQXJBTVBoTlo3QUVvaXZndEVGOWZnNEdpTFg3aUNtSEpveU43LXBXRFFvMkZXVnJrZVVxdEdHRjlTTFJQaG5fWExSb1RhMF9xVmlpRGoxVllPbV84T1VGdk40cmR0aW5xYVd6b1h3OEpSQkxsWWJReE84NDhlU01pODVRMTdiM3l0Mkp6QjdlMHdvbGdqV05ORkUxbmJNc2w1QVg3eGlva2haYjR3djg?oc=5",
+   "pubDate": "2026-12-28T09:35:31.000Z"
   },
   {
    "cur": "JPY",
@@ -87,31 +101,17 @@
   },
   {
    "cur": "JPY",
+   "title": "日本央行會議紀要公布後日圓表現不佳，歐元跳漲",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekpocjBOQjJOLW1KVTJfRWdnd0xMZzRYNG5vT0VtQXR5NVpTOVVMYkJZOGpPYnBUbFVaS0E0U0hKcUZ4NEpnZERqLU1SSmlrSDlES1Q2eXZ6S3hwY2F3WXFueUhFaHdrdFcyRHE0bWpzMlRKMkNuRTFfS1N4RzQzdzJuNDhiOEtURC1SQlBwUzNCSGJpSDlBNzFSNmtaRW5KdTlTSDlTN05kSVlQaFRqNUxQX2ZiV1RxUVZVVkYtbXpsTy1EYXpv?oc=5",
+   "pubDate": "2026-12-28T07:56:38.000Z"
+  },
+  {
+   "cur": "JPY",
    "title": "國際金融：日銀會議意見摘要未釋升息訊號，強化日圓走弱觀點，匯價下探163",
    "source": "富聯網",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzFOU3hHSkhJcDVHWkUwR1htNy1KQTA5R2hMRF84emRPQ0RqRnNRV3IzVDFQR0xrYWQ0OVoxd0YtbU53d05QcFNnQU1MTU1ycDNoSmRuWUN5blRKeENHSkZtYnMya2kxM214ZzVrUE82dHZIMldPUHI3QWlwZkdxTEx3UXhGUTA0dmtSR1dZQlBTUQ?oc=5",
    "pubDate": "2026-12-28T04:10:00.000Z"
-  },
-  {
-   "cur": "JPY",
-   "title": "日銀憂日圓推升通膨卻不夠鷹！日圓失守162後維持弱勢 看空派暗喜",
-   "source": "經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DbFpyN3c2TDN1OU43Y2RXUmFwYmE1SGNUS29iTEJ5LVNxeWphSmRJU2hELWlYei1wLWdld0dxUmlTNDBkTjVtMy1tMnNxdXNOOVhQdTQwMzJGZ9IBX0FVX3lxTFBpSnpfRnQyQ2JKLW0zMFliV0Z5XzlGU2VCQ1N3Umk5WmxBRTZLRGJxb0lIdFYtYnVteDkySndIQTRwZVRiUE5oQWZQdVZSTVJ2RFJqZ2YzM1BZRW1INUY0?oc=5",
-   "pubDate": "2026-12-28T03:00:45.000Z"
-  },
-  {
-   "cur": "JPY",
-   "title": "東京匯市日圓在161日圓後半小幅走貶，日本銀行「主要意見」公佈後市場反應有限",
-   "source": "BigGo 財經",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnZHk2Y0JFSE1tSVR6RENwNG8wd2xMcUxlUHEzQ0w2Mzg4NGh2VE1DT1pON3ZkYW90TkprVXB1WF9tZ09hUzg0WkRmc2hiS0ZQelZYanpOTzA4YXRITF9kZWQ5OENEWXVvZWtzNWVxMXdsUFU0MFl3U19B?oc=5",
-   "pubDate": "2026-12-28T00:35:00.000Z"
-  },
-  {
-   "cur": "JPY",
-   "title": "匯率期貨趨勢專欄－日圓走貶逼近政府干預警戒線- 產業特刊- 工商時報",
-   "source": "中時新聞網",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12X1BpUGliOG40NHgwUFV5aWY5ckpBYTlLY3ZEdHNySDd5ZFhwT2tpT1BHR2hRb0ZnSGM2Yi1zRDNZSm5FdllaczlhM1pTeFFJR1R4dF8zdWE1aXJjUGlNQUV3bFdqS09tUWFB?oc=5",
-   "pubDate": "2026-12-27T20:10:00.000Z"
   },
   {
    "cur": "EUR",
@@ -122,31 +122,24 @@
   },
   {
    "cur": "EUR",
-   "title": "【凌雲趨勢】歐元兌瑞郎參考匯率連兩筆報0.9249 節後回到0.9293還要漲多少？",
-   "source": "鉅聞天下",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5RVRNVlplVTdBZkVaZjBNVDRxdm5BQ19FSHpLZDlXbVdsMEgxNGF2a1ZkcEVjUVpyWkx6a3VtbmlkcWRDeVN2UG9HQndVMnkzalV3SFBTeE9SU042ZFE?oc=5",
-   "pubDate": "2026-12-25T08:13:00.000Z"
+   "title": "歐元今年兌美元貶近9% 恐創11年最大年度跌幅",
+   "source": "優分析 UAnalyze",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQXhIR1lyLTZIYUFVR3ljWk1CN2IzQmRrc1dNdVBjemtvbm01aTJrdXpGUEhQMWFxenpibXZ6V3MwanMxek9ka0pXRERWRkxlZ05PUU1B?oc=5",
+   "pubDate": "2026-12-28T01:53:00.000Z"
   },
   {
    "cur": "EUR",
-   "title": "歐洲央行三度升息仍難敵「AI美元」，歐元全年跌近9%距平價一步之遙",
+   "title": "美歐貨幣政策分歧擴大！歐元恐創2015年來最大年度跌幅 日圓面臨干預風險",
+   "source": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XV0drdjlCVHFHanVpMHQ4NjZkcGNHSUVRbzBFMEV3ZElfU1FwdXkzNjlYN1htMVk5LTQ2REdmTzIxRkZCWFpoNDUwZnB5WVlfOHlZVmpSYlRqTzZqOVdv0gFkQVVfeXFMTnFuLXo3MXBYZ3djYkNsWmFzMmU0Y3JMQ3c2QW0zLUlhZkE1QURjSnJzZXMyYWEtclFxRGdMNlRLcVIwMGR3MHNZSVNlT1RWQnZPUDFJMXJqOWE4V256MEhpSmFWdA?oc=5",
+   "pubDate": "2026-12-28T02:32:58.000Z"
+  },
+  {
+   "cur": "EUR",
+   "title": "歐元走弱、美元一枝獨秀 升息步調差異壓縮日圓防線",
    "source": "BigGo 財經",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14RnRqUm9fSVdtX015Z0Z1aG5kYU9icmVwVVVRRWxCUi01NXQzaFNrUERnNGdHdEd6NWVWd19WdEtuRjNMaXp6dHFrNUFGS1hNYWZRZ1RlSWRMQmQxUW95eEMtd1VMTE1SOXB0Z1l5NVZXLWhzRkxiVGNB?oc=5",
-   "pubDate": "2026-12-26T23:55:00.000Z"
-  },
-  {
-   "cur": "EUR",
-   "title": "歐元兌美元年跌近9% 恐創2015年以來最差年度表現",
-   "source": "商傳媒 - SUN MEDIA",
-   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPZ2hFSWt1bDllcURXaXlVZXZPWXBJSVgyZlhQWEVWTUZ3V0pPWnkxUXZLME1mNHNNSHFaRENZLXRIZmE4cVNOUFhwRnRPN0hCMlgxWk9PZk13clh3YV9NV1hrZWIySVNJNzlEZ2NZbElzR3J6aVdmcHhUdGJxOUVFS2lNUUxHcmFpRGM0LVhFU3RLT2h5d09zNW4ybjlQNTRCYzU1TFZaaF84QVVLanUwb1B1cUJkVzJCQy1HZmhMcTRnN0Z5RnduZlFOSFZHQUlsV2l3X182N2plbzVpQ05kVThfRkxOSEN5cFMzREw5Q1VzR3NsZ2lST2h3SzFhNm5lNUxWWjkzYmtoOW9oSU1WOW9nYjdWUFFTdlh1SGF2ZklNX1pFTElUSGc4RFZMQlRfVzJQbUJnaVpycW9yZGQ5NlFjSFJ0WXhwZmF5MEhvbjl1dw?oc=5",
-   "pubDate": "2026-12-25T13:39:35.000Z"
-  },
-  {
-   "cur": "EUR",
-   "title": "1.0663：歐元/美元跌破該水平後可能進入新一輪下行行情",
-   "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWFZRzVNdzY1STRHMmI1SUxLalZfcGt3V2o4TWVoRW14WENHTm5UZzN0TDdLdU5NQlA0WnF6SlA4MS1MdjdZdFFjb1M1TEU3MVVlMzBxUkpSRXpCaDJldVZPSVhQOVpBbkkzaXA2Q0VuX0JZZjNtQmlocWRuZXIwNHVvUWJjOGx4VjVFZkxMOWNqa2Q0NWUyakotNkFEQlYxTERyQk5DbW1QbzVTSXRHd2t2eUpSa0p4WDZKTFJldjhNT2xzaEVybHYtQQ?oc=5",
-   "pubDate": "2026-12-28T06:03:26.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Q1BBXzRSVHF6Z254WnI2ZlZmVWZQVlBVSkszUGlPOWNGNjV6aTA5bWV5b3JqdmVUX1dPTXZKNUEzNEtBV1RQZ0lrTU9ReXk1NUwza185MjBOdmJJd1hJM190U2ZqeHpacWl3a3g3UEpfSXIxcDhheXVn?oc=5",
+   "pubDate": "2026-12-27T05:57:41.000Z"
   },
   {
    "cur": "EUR",
@@ -157,10 +150,24 @@
   },
   {
    "cur": "EUR",
+   "title": "歐元兌美元年跌近9% 恐創2015年以來最差年度表現",
+   "source": "品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56c2FVVXhXbG1SeXEzQ3dhRGc3UWRqbTFpT1U2NWRQWjNnOWtsUmlYT2NFUHBCYUZmLTFGTkVpSHFSWnFZWHlfRkZlLTZ2Z00?oc=5",
+   "pubDate": "2026-12-25T13:39:35.000Z"
+  },
+  {
+   "cur": "EUR",
    "title": "歐元兌美元2027年能否觸及平價：利差擴大與增長差異的終極對決",
    "source": "富途牛牛",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYlpNanRHay0zWURmeF9URllUUWFEX3RlYTZsamk3UlBqNUR4YXdCWllCZXBEdmluWTZYaVlfOVRXaV9GRHBhUzZva1JHU0pmWVgyVXNGNV9LMU9yRzYtOXhKMnRsM0VMUjV4OGVPU3BiQXZzd3BNMzRjTnpjaGNWLXExam1ubHFHcVJta1JvUERDMnBEX1BESw?oc=5",
    "pubDate": "2026-12-25T13:52:48.000Z"
+  },
+  {
+   "cur": "EUR",
+   "title": "歐洲央行三度升息仍難敵「AI美元」，歐元全年跌近9%距平價一步之遙",
+   "source": "BigGo 財經",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14RnRqUm9fSVdtX015Z0Z1aG5kYU9icmVwVVVRRWxCUi01NXQzaFNrUERnNGdHdEd6NWVWd19WdEtuRjNMaXp6dHFrNUFGS1hNYWZRZ1RlSWRMQmQxUW95eEMtd1VMTE1SOXB0Z1l5NVZXLWhzRkxiVGNB?oc=5",
+   "pubDate": "2026-12-26T23:55:00.000Z"
   },
   {
    "cur": "CNY",
@@ -185,17 +192,17 @@
   },
   {
    "cur": "CNY",
-   "title": "中國匯市：外匯交易中心人民幣匯率指數上周兩升一跌，CFETS指數下跌至106.17",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VSHZrRkNMMlFyZDg1ZjNmeW1SQlM3Y0xOdjlXZVExVVJacU0tWDFhTUgwYTdDQmFvSmxGeExWZEVjTnIweEVWaWwxQVFWRzAwMEJwUGpXYm5TN2RmQmFoTjNib3BtdGVOYkM5NWZQeGJVZVB3bXB5ZA?oc=5",
-   "pubDate": "2026-12-28T00:37:00.000Z"
-  },
-  {
-   "cur": "CNY",
    "title": "2026財經新聞回顧與展望/經濟穩貿易強 人民幣今年升值超4% 專家：中美利差有望收窄 明年匯率料升見6.25",
    "source": "大公文匯網",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uaFVGTThWM3ZuZDk5QUUtaU5sb2NhNXNyZE9IM09hUGEyRllJQXZDdXh2YTNKc3I0SG5uTHV1OEpBM2RGc1J4Q3AyRnVZU0lsMXJ5UXBiOTJoQTVoX1U1cFlybzEtR3FFSUlrVkNOMko3bXFl?oc=5",
    "pubDate": "2026-12-25T20:20:45.000Z"
+  },
+  {
+   "cur": "CNY",
+   "title": "中國匯市：外匯交易中心人民幣匯率指數上周兩升一跌，CFETS指數下跌至106.17",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VSHZrRkNMMlFyZDg1ZjNmeW1SQlM3Y0xOdjlXZVExVVJacU0tWDFhTUgwYTdDQmFvSmxGeExWZEVjTnIweEVWaWwxQVFWRzAwMEJwUGpXYm5TN2RmQmFoTjNib3BtdGVOYkM5NWZQeGJVZVB3bXB5ZA?oc=5",
+   "pubDate": "2026-12-28T00:37:00.000Z"
   },
   {
    "cur": "CNY",
@@ -219,11 +226,18 @@
    "pubDate": "2026-12-28T01:26:04.000Z"
   },
   {
-   "cur": "AUD",
-   "title": "澳元/美元(AUDUSD)匯率, 走勢圖, 即時行情",
-   "source": "Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vSHllZm5lX2lEQU1rYUxuZ083YVZVYlF1LTVuNXlpRm1DVE5nb1plZXFVVFpweUJvM3UtTmJ4NEREaVNTVXpCT0R1VS1rcVhxajZVZzFnZTVzUQ?oc=5",
-   "pubDate": "2026-12-25T08:00:00.000Z"
+   "cur": "GBP",
+   "title": "歐元/英鎊價格分析：歐元在對稱三角形內小幅上漲",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLWZqOXM3b056a2d3VVJGMTR2ZVRRalR2ajZMTXhXTWtGMlZaQkFLUW9NSkozNWNIRGJia0RTOUt0Q3dqaTRHNVVPZ01GVmhHaGhRcVJFQnBycUY1Sjl3aVFpRU41aGh5M2N3OG5ZV293c1l1dC1Gb1c1WGZDZjh0cXlFb3FlMHFhUzhlNDhCU201eXNSSFVzUDNSZ2pqbnVacWF4MUxJdVUyWlBLaGZfa2lxRl9NUHlmMmRGQ2Fia0hPb1BCdnNzOHAxbHJSUQ?oc=5",
+   "pubDate": "2026-12-28T09:45:08.000Z"
+  },
+  {
+   "cur": "GBP",
+   "title": "在適度避險情緒下，英鎊收窄此前跌幅",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmtRUG9tTE5CSGpwaW9ySWpHb1czRnVVUTU4cnN2QjR2OS1KY3kyenRzUzQ1V21kQ04xQjI4eDBQVXVpQW1Qa1NzN2VCY1kxc0hjVFB3SVNXQm1PTm1EYjRRNTZFQ2R0UHFEa0txUi05NXEtWTBiaml5eTFsMV91YmdVblZfQW9fQVc4cmZOeGQ5THJuSmhPU0NCU2xKV01HMzZ5Mmt2TlVlTFdpTlRoaGpB?oc=5",
+   "pubDate": "2026-12-28T07:07:35.000Z"
   },
   {
    "cur": "GBP",
